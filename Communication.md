@@ -134,7 +134,7 @@ Issues needing consideration:
         
 ![Screenshot 2024-04-20 at 6.27 PM](https://github.com/svg2fontTeam/SVG2Fontify/assets/70363769/dd1c56e4-890f-4756-88b1-8ad339068f7d)
 
-### Parts
+ **Parts**
 
 1. **Figma Plugin Form**
     1. Create state management functions for form submission. (If you want to review what you learned…)
