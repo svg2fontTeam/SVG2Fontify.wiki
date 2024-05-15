@@ -160,7 +160,7 @@ Issues needing consideration:
 
 ## 240422
 
-## Testing Strategy
+ **Testing Strategy**
 
 ```markdown
 ## Purpose
