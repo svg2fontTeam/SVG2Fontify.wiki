@@ -1,6 +1,6 @@
 # 📖 Meeting Notes
 
-## 240408
+## 🗓 240408
 Date: April 8th, 21:30
 
 Location: ZEP
@@ -11,7 +11,7 @@ Attendees: Donguk Kim, Jina Kim, Hyojin Jung
 
 ***
 
-## 240409
+## 🗓 240409
 Date: April 9th, 20:00
 
 Location: ZEP
@@ -24,7 +24,7 @@ Attendees: Donguk Kim, Jina Kim, Seungho Yoon
 
 ***
 
-## 240410
+## 🗓 240410
 Date: April 10th, 21:00
 
 Location: ZEP
@@ -33,7 +33,7 @@ Attendees: Donguk Kim, Jina Kim, Seungho Yoon, Hyojin Jung
 
 ***
 
-## 240413
+## 🗓 240413
 Date: April 13th, 17:00
 
 Location: Icon Building 12th Floor
@@ -66,7 +66,7 @@ Issues needing consideration:
 
 ***
 
-## 240415
+## 🗓 240415
 
 1. Monday: Everyone to design UI/features + create TDD capable useCases and align development environments by uploading to the repo.
     1. UI Design (Jina Kim)
@@ -96,7 +96,7 @@ Issues needing consideration:
 
 ***
 
-## 240420
+## 🗓 240420
 
 1. **Tasks for Today**
 - [x] Divide work in detail
@@ -158,7 +158,7 @@ Issues needing consideration:
 
 ***
 
-## 240422
+## 🗓 240422
 
  **Testing Strategy**
 
@@ -243,7 +243,7 @@ Enable users to convert SVG files to iconfont files using the plugin in Figma so
 
 ***
 
-## 240511
+## 🗓 240511
 - [x] Write about
 
 - [x] Set license
@@ -266,7 +266,7 @@ Enable users to convert SVG files to iconfont files using the plugin in Figma so
 
 ***
 
-## 240513
+## 🗓 240513
 1. Create presentation materials
 * Select topic → Summarize content from team notes (@Donguk Kim)
 
